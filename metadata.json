@@ -1,0 +1,7 @@
+{
+  "name": "Blockchain Smart Health Consulting System",
+  "description": "Blockchain-Based Smart Health Consulting Online System with cryptographic SHA-256 ledger verification, doctor appointments, consultation workflow, and tamper-evident medical record auditing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
