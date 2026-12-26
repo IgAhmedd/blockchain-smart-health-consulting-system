@@ -1,20 +1,77 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Blockchain-Based Smart Health Consulting Online System
 
-# Run and deploy your AI Studio app
+## Project Overview
 
-This contains everything you need to run your app locally.
+A blockchain-based healthcare consultation system designed to demonstrate secure healthcare record management, digital consultations, appointment scheduling, and data integrity verification.
 
-View your app in AI Studio: https://ai.studio/apps/d2157574-f7d0-4b5d-80e8-ded6924cad0e
+## Key Features
 
-## Run Locally
+- Patient and doctor dashboards
+- User authentication and registration
+- Online appointment booking
+- Digital healthcare records
+- Blockchain-based record verification
+- SHA-256 hashing
+- Responsive user interface
 
-**Prerequisites:**  Node.js
+## Technology Stack
 
+### Frontend
+- React.js
+- TypeScript
+- Tailwind CSS
+- Vite
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Backend
+- Node.js
+- Express.js
+
+### Blockchain
+- SHA-256 Hashing
+- Blockchain Ledger
+- Data Integrity Verification
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/IgAhmedd/blockchain-smart-health-consulting-system.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd blockchain-smart-health-consulting-system
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Run the application
+
+```bash
+npm run dev
+```
+
+### 5. Open in browser
+
+http://localhost:3000
+
+## Project Objectives
+
+- Demonstrate blockchain applications in healthcare.
+- Improve healthcare record integrity.
+- Simplify patient and doctor interactions.
+- Demonstrate digital healthcare management.
+
+## Deployment
+
+Vercel deployment coming soon.
+
+## Disclaimer
+
+This project is developed for academic and educational purposes. It is not intended for real-world clinical use or storing sensitive patient information.
